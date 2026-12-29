@@ -4,7 +4,7 @@ title: "Hyper Yocomix"
 type: "record"
 date: "2026-09-17"
 artist: "石田燿子"
-categories: ["词曲提供"]
+categories: ["翻唱"]
 recordNo: "GNCA-1020"
 recordPrice: "2,667円"
 recordReleaseDate: "2004.08.25"

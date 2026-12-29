@@ -4,7 +4,7 @@ title: "REVIVES II -Lia Sings beautiful anime songs-"
 type: "record"
 date: "2026-09-17"
 artist: "Lia"
-categories: ["词曲提供"]
+categories: ["翻唱"]
 recordNo: "LIAM-0002"
 recordPrice: "3,000円"
 recordReleaseDate: "2019.12.18"

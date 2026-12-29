@@ -4,7 +4,7 @@ title: "#アニソンForever vol.1"
 type: "record"
 date: "2026-09-17"
 artist: "美郷あき"
-categories: ["词曲提供"]
+categories: ["翻唱"]
 recordNo: "QARF-60287"
 recordPrice: "2,045円"
 recordReleaseDate: "2024.11.26"

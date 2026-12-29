@@ -4,7 +4,7 @@ title: "IMAGINATION vol.1"
 type: "record"
 date: "2026-09-17"
 artist: "月ノ美兎"
-categories: ["词曲提供"]
+categories: ["翻唱"]
 recordNo: "数量限定版：QECR-91001"
 recordPrice: "5,000円"
 recordReleaseDate: "2019.04.24"

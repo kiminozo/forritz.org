@@ -4,7 +4,7 @@ title: "DOUBLE S"
 type: "record"
 date: "2026-09-17"
 artist: "HANDA SASA with DJ SASA"
-categories: ["词曲提供"]
+categories: ["翻唱"]
 recordNo: "SASA33-01"
 recordPrice: "926円"
 recordReleaseDate: "2015.05.09"

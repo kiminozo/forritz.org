@@ -4,7 +4,7 @@ title: "D4DJ Groovy Mix カバートラックス vol.5"
 type: "record"
 date: "2026-09-17"
 artist: "Lyrical Lily"
-categories: ["词曲提供"]
+categories: ["翻唱"]
 recordNo: "BRMM-10543"
 recordPrice: "3,500円"
 recordReleaseDate: "2022.07.20"
