@@ -16,6 +16,5 @@ slug: "/songs/life-meigu"
 tags: []
 remarks: ""
 license: { } 
-slug: "/songs/life"
 ---
 
