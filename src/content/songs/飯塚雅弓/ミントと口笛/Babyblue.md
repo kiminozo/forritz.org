@@ -1,15 +1,17 @@
 ---
 title: "Babyblue"
-titlech: "嫩藍色"
+titlech: ""
 type: "song"
-date: "2013-03-30"
-order: 300308
+date: ""
+order: 70103 
 discography: ["ミントと口笛"]
-discographyId: ["minto_to_kuchibue"]
+discographyId: ["minto-to-kuchibue"]
 vocal: ["飯塚雅弓"]
-composer: ["岡崎律子"]
+composer: ["長谷川智樹"]
 lyricist: ["岡崎律子"]
 arranger: ["長谷川智樹"]
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
 slug: "/songs/babyblue"
 tags: []
 remarks: ""

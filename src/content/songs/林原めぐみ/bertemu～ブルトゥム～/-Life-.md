@@ -2,18 +2,20 @@
 title: "-Life-"
 titlech: ""
 type: "song"
-date: "2013-04-05"
-order: 360308
-discography: ["bertemu～ブルトゥム～"]
-discographyId: ["bertemu"]
+date: ""
+order: 250502 
+discography: ["bertemu～ブルトゥム～","Touch and Go!!"]
+discographyId: ["bertemu-burutoumu","touch-and-go","vintage-white","vintage-denim"]
 vocal: ["林原めぐみ"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["岩本正樹"]
-slug: "/songs/life-megmi"
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
+slug: "/songs/life-meigu"
 tags: []
 remarks: ""
-license: {type: "reproduced",author: "Orika",reproduced-url: "https://orikamushi.netlify.app",reproduced-website: "織歌蟲"}
-quote: "/songs/life"
+license: { } 
+slug: "/songs/life"
 ---
 

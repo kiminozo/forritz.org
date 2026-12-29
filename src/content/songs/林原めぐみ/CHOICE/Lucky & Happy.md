@@ -2,15 +2,17 @@
 title: "Lucky & Happy"
 titlech: ""
 type: "song"
-date: "2013-04-07"
-order: 361003
-discography: ["CHOICE"]
-discographyId: ["choice"]
+date: ""
+order: 251401 
+discography: ["CHOICE","A Happy Life"]
+discographyId: ["choice","a-happy-life-meigu"]
 vocal: ["林原めぐみ"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["たかはしごう"]
-slug: "/songs/lucky-and-happy-megmi"
+chorus: []
+chorusArrange: []
+slug: "/songs/lucky-happy-megui"
 tags: []
 remarks: ""
 license: {type: "reproduced",author: "Orika",reproduced-url: "https://orikamushi.netlify.app",reproduced-website: "織歌蟲"}

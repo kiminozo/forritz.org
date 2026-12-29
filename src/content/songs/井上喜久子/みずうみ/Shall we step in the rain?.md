@@ -2,14 +2,16 @@
 title: "Shall we step in the rain?"
 titlech: ""
 type: "song"
-date: "2013-03-27"
-order: 300109
-discography: ["みずうみ"]
-discographyId: ["mizumi"]
+date: ""
+order: 100208 
+discography: ["みずうみ","そらいろのえほん"]
+discographyId: ["mi-zu-umi","sora-iro-no-e-hon"]
 vocal: ["井上喜久子"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["島健"]
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
 slug: "/songs/shall-we-step-in-the-rain"
 tags: []
 remarks: ""

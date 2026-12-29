@@ -1,15 +1,17 @@
 ---
 title: "Romantic Flight"
-titlech: "浪漫飛行"
+titlech: ""
 type: "song"
-date: "2013-03-31"
-order: 350102
-discography: ["sky"]
-discographyId: ["sky"]
+date: ""
+order: 310201 
+discography: ["sky","BEST ALBUM"]
+discographyId: ["sky","best-album"]
 vocal: ["堀江由衣"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["村山達哉"]
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
 slug: "/songs/romantic-flight"
 tags: []
 remarks: "radio「堀江由衣的天使蛋」OP"

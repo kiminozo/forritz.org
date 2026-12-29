@@ -2,14 +2,16 @@
 title: "everyday"
 titlech: ""
 type: "song"
-date: "2013-03-30"
-order: 300312
+date: ""
+order: 70104 
 discography: ["ミントと口笛"]
-discographyId: ["minto_to_kuchibue"]
+discographyId: ["minto-to-kuchibue"]
 vocal: ["飯塚雅弓"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["長谷川智樹"]
+chorus: ["岡崎律子", "飯塚雅弓"]
+chorusArrange: ["岡崎律子"]
 slug: "/songs/everyday"
 tags: []
 remarks: ""

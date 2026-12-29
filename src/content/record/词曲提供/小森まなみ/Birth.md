@@ -2,17 +2,15 @@
 id: "birth"
 title: "Birth"
 type: "record"
-date: "2017-02-04"
+date: "2026-09-17"
 artist: "小森まなみ"
 categories: ["词曲提供"]
-recordNo: ""
-recordPrice: ""
+recordNo: "KICS-464"
+recordPrice: "2,913円"
 recordReleaseDate: "1994.12.16"
-recordPublisher: ""
-recordType: ""
-order: 5000
+recordPublisher: "KING RECORDS"
+recordType: "7th"
+order: 190400 
 slug: "/discography/birth"
-coverImage: "252998010.jpg"
+coverImage: "Birth.jpg"
 ---
-
-
