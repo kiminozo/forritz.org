@@ -7,7 +7,7 @@ order: 191608
 discography: ["JEWEL"]
 discographyId: ["jewel"]
 vocal: ["小森まなみ"]
-composer: ["Ritz(岡崎律子)-->"]
+composer: ["Ritz"]
 lyricist: ["小森まなみ"]
 arranger: ["池間史規"]
 chorus: ["岡崎律子"]

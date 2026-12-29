@@ -7,7 +7,7 @@ order: 190801
 discography: ["Tiny Angel"]
 discographyId: ["tiny-angel"]
 vocal: ["小森まなみ"]
-composer: ["Ritz(岡崎律子)-->"]
+composer: ["Ritz"]
 lyricist: ["小森まなみ"]
 arranger: ["池間史規"]
 chorus: ["岡崎律子"]

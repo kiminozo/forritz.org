@@ -7,7 +7,7 @@ order: 191503
 discography: ["Precious Moments"]
 discographyId: ["precious-moments"]
 vocal: ["小森まなみ"]
-composer: ["Ritz(岡崎律子)-->"]
+composer: ["Ritz"]
 lyricist: ["小森まなみ"]
 arranger: ["池間史規"]
 chorus: ["岡崎律子"]
