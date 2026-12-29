@@ -1,16 +1,18 @@
 ---
 title: "Angel 恋をした"
-titlech: "戀上 Angel"
+titlech: ""
 type: "song"
-date: "2013-03-31"
-order: 350109
-discography: ["sky"]
-discographyId: ["sky"]
+date: ""
+order: 310202 
+discography: ["sky","BEST ALBUM"]
+discographyId: ["sky","best-album"]
 vocal: ["堀江由衣"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["松浦有希"]
-slug: "/songs/angel-koi-woshita"
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
+slug: "/songs/angel-koi-wo-shi-ta"
 tags: []
 remarks: ""
 license: {type: "reproduced",author: "Orika",reproduced-url: "https://orikamushi.netlify.app",reproduced-website: "織歌蟲"}

@@ -5,7 +5,7 @@ type: "song"
 date: "2017-02-05"
 order: 50021
 discography: ["男の気持ち、わかりたいなら"]
-discographyId: ["otoko-no-kimochi"]
+discographyId: ["otoko-no-kimochi-wakari-tai-nara"]
 vocal: ["伊藤敏博"]
 composer: ["森野律"]
 lyricist: ["伊藤敏博"]

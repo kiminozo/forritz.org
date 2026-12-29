@@ -2,17 +2,19 @@
 title: "Good-bye Good Days"
 titlech: ""
 type: "song"
-date: "2017-02-04"
-order: 40016
+date: ""
+order: 320106 
 discography: ["メッセージ"]
-discographyId: ["message"]
+discographyId: ["messeeji"]
 vocal: ["本間かおり"]
 composer: ["岡崎律子"]
 lyricist: ["森野律"]
 arranger: ["飛沢宏元"]
+chorus: []
+chorusArrange: []
 slug: "/songs/good-bye-good-days"
 tags: []
-remarks: ""
+remarks: "元はエレナーの為に岡崎さんが書き下ろした曲"
 license: {type: "reproduced",author: "Orika",reproduced-url: "https://orikamushi.netlify.app",reproduced-website: "織歌蟲"}
 ---
 

@@ -1,0 +1,21 @@
+---
+title: "Happy Happy Birthday"
+titlech: ""
+type: "song"
+date: ""
+order: 191608 
+discography: ["JEWEL"]
+discographyId: ["jewel"]
+vocal: ["小森まなみ"]
+composer: ["Ritz"]
+lyricist: ["小森まなみ"]
+arranger: ["池間史規"]
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
+slug: "/songs/happy-happy-birthday"
+tags: []
+remarks: ""
+license: { } 
+---
+
+暂无歌词

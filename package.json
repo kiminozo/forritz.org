@@ -5,10 +5,10 @@
   "version": "3.0.0",
   "author": "kiminozo<kiminozoeien@gmail.com>",
   "scripts": {
-    "develop": "gatsby develop",
+    "dev": "gatsby develop",
     "start": "gatsby develop",
     "build": "gatsby clean && gatsby build",
-    "serve": "gatsby serve",
+    "show": "gatsby serve",
     "clean": "gatsby clean",
     "typecheck": "tsc --noEmit"
   },

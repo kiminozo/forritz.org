@@ -24,7 +24,7 @@ export const query = graphql`
     coverImages: allFile(
       filter: {
         relativeDirectory: { regex: "/record.+/" }
-        extension: { in: ["png", "jpg", "webm"] }
+        extension: { in: ["png", "jpg", "jpeg", "webp"] }
       }
     ) {
       nodes {

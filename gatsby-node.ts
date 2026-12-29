@@ -320,13 +320,16 @@ export const createPages: GatsbyNode['createPages'] = async ({
   );
 
   const songs = data.songs.edges;
+  const createdSongSlugs = new Set<string>();
 
   songs.forEach(({ node }) => {
     const { slug, quote } = node.frontmatter;
 
-    if (!slug) {
+    if (!slug || createdSongSlugs.has(slug)) {
       return;
     }
+
+    createdSongSlugs.add(slug);
 
     createPage({
       path: slug,
@@ -709,23 +712,28 @@ const getSongReleaseDate = async (
   })
 
   const releaseDates = Array.from<RecordSource>(result.entries)
-    .filter((record: any) => {
+    .filter((record) => {
       const fm = record.frontmatter
+      const releaseDate = fm?.recordReleaseDate
 
       return (
-        fm.type === 'record' &&
-        !!fm.id &&
+        fm?.type === 'record' &&
+        typeof fm.id === 'string' &&
         discographyIds.includes(fm.id) &&
-        !!fm.recordReleaseDate
+        typeof releaseDate === 'string' &&
+        /^\d{4}/.test(releaseDate)
       )
     })
-    .map((record) => record.frontmatter.recordReleaseDate!
-    )
-    .sort((a, b) =>
-      a.localeCompare(b)
-    );
+    .map((record) => record.frontmatter.recordReleaseDate as string)
+    .sort((a, b) => a.localeCompare(b));
 
-  const releaseDate = releaseDates[0]!
+  const releaseDate = releaseDates[0]
+
+  // 歌曲没有关联到有效发行日期时，返回 null，避免构建过程因 substring 崩溃。
+  if (!releaseDate) {
+    return null
+  }
+
   return {
     songReleaseDate: releaseDate,
     songYear: releaseDate.substring(0, 4),

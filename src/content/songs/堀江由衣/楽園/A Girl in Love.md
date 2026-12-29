@@ -2,14 +2,16 @@
 title: "A Girl in Love"
 titlech: ""
 type: "song"
-date: "2013-03-31"
-order: 350202
-discography: ["楽園"]
-discographyId: ["rakuen"]
+date: ""
+order: 310402 
+discography: ["楽園","BEST ALBUM"]
+discographyId: ["rakuen","best-album"]
 vocal: ["堀江由衣"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
-arranger: ["村山達哉","礒江俊道"]
+arranger: ["村山達哉", "礒江俊道"]
+chorus: ["岡崎律子"]
+chorusArrange: ["岡崎律子"]
 slug: "/songs/a-girl-in-love"
 tags: []
 remarks: "《妹妹公主》的Op完整版"

@@ -1,19 +1,21 @@
 ---
-title: "シンシア・愛する人［DearつばめVersion］"
-titlech: "真诚 (sincere) 的爱人"
+title: "シンシア・愛する人［Dearつばめversion］"
+titlech: ""
 type: "song"
-date: "2013-04-07"
-order: 360813
+date: ""
+order: 251003 
 discography: ["feel well"]
 discographyId: ["feel-well"]
 vocal: ["林原めぐみ"]
 composer: ["岡崎律子"]
 lyricist: ["岡崎律子"]
 arranger: ["光宗信吉"]
-slug: "/songs/sincere-aisu-ru-nin-dear"
+chorus: []
+chorusArrange: ["岡崎律子"]
+slug: "/songs/shinshia-aisuru-hito-dear-tsuba-me-version"
 tags: []
 remarks: "新Chorus Arrange"
-license: {type: "reproduced",author: "Orika",reproduced-url: "https://orikamushi.netlify.app",reproduced-website: "織歌蟲"}
+license: { } 
 quote: "/songs/sincere-aisu-ru-nin"
 
 ---

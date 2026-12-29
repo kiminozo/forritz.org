@@ -155,12 +155,45 @@ const getRemarks = (remarks?: string | null): string[] => {
 };
 
 /**
+ * 同一首歌可能因为收录在不同专辑中而存在多条记录。
+ * 年表以 slug 作为歌曲唯一标识，只保留资料较完整的一条。
+ */
+const getSongQuality = (song: SongInfo): number => {
+    const { frontmatter, fields } = song;
+
+    return (
+        (fields?.songReleaseDate ? 4 : 0) +
+        (frontmatter.date ? 2 : 0) +
+        (frontmatter.vocal?.length ? 1 : 0) +
+        (frontmatter.composer?.length ? 1 : 0) +
+        (frontmatter.lyricist?.length ? 1 : 0) +
+        (frontmatter.arranger?.length ? 1 : 0)
+    );
+};
+
+const uniqueSongs = (songs: SongInfo[]): SongInfo[] => {
+    const songsByKey = new Map<string, SongInfo>();
+
+    songs.forEach((song) => {
+        const key = song.frontmatter.slug ||
+            `${song.frontmatter.title ?? ''}|${song.frontmatter.vocal?.join('|') ?? ''}`;
+        const existing = songsByKey.get(key);
+
+        if (!existing || getSongQuality(song) > getSongQuality(existing)) {
+            songsByKey.set(key, song);
+        }
+    });
+
+    return Array.from(songsByKey.values());
+};
+
+/**
  * 按年份分组
  */
 const groupByYear = (songs: SongInfo[]) => {
     const groups = new Map<string, SongInfo[]>();
 
-    songs.forEach((song) => {
+    uniqueSongs(songs).forEach((song) => {
         const year = song.fields?.songYear ?? '年代未知';
 
         if (!groups.has(year)) {
