@@ -7,7 +7,7 @@ artist: "小森まなみ"
 categories: ["词曲提供"]
 recordNo: "OBC-9801"
 recordPrice: "762円"
-recordReleaseDate: "1998.12"
+recordReleaseDate: "1998"
 recordPublisher: "KING RECORDS"
 recordType: "Single"
 order: 190900 
