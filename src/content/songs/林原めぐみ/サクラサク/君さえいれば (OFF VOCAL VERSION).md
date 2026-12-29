@@ -5,7 +5,7 @@ type: "song"
 date: ""
 order: 250804 
 discography: ["サクラサク"]
-discographyId: ["sakura-saku"]
+discographyId: ["sakura-saku-megu"]
 vocal: []
 composer: ["岡崎律子"]
 lyricist: []
