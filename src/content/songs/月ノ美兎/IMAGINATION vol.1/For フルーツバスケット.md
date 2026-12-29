@@ -16,6 +16,7 @@ slug: "/songs/for-furuutsu-basuketto"
 tags: []
 remarks: ""
 license: { } 
+quote: "/songs/for-fruits-basket"
 ---
 
 暂无歌词
