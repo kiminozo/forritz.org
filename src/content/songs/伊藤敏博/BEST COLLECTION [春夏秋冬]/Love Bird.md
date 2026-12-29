@@ -7,7 +7,7 @@ order: 90201
 discography: ["BEST COLLECTION [春夏秋冬]"]
 discographyId: ["best-collection-shunkashuutou"]
 vocal: ["伊藤敏博"]
-composer: ["森野律(岡崎律子)-->"]
+composer: ["森野律"]
 lyricist: ["伊藤敏博"]
 arranger: ["山本健司"]
 chorus: []

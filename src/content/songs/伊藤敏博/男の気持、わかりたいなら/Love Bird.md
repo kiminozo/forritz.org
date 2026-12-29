@@ -7,7 +7,7 @@ order: 90001
 discography: ["男の気持、わかりたいなら"]
 discographyId: ["otoko-no-kimochi-wakari-tai-nara"]
 vocal: ["伊藤敏博"]
-composer: ["森野律(岡崎律子)-->"]
+composer: ["森野律"]
 lyricist: ["伊藤敏博"]
 arranger: ["?"]
 chorus: []
