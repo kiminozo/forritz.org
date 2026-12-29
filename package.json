@@ -8,7 +8,7 @@
     "dev": "gatsby develop",
     "start": "gatsby develop",
     "build": "gatsby clean && gatsby build",
-    "serve": "gatsby serve",
+    "show": "gatsby serve",
     "clean": "gatsby clean",
     "typecheck": "tsc --noEmit"
   },
