@@ -320,13 +320,16 @@ export const createPages: GatsbyNode['createPages'] = async ({
   );
 
   const songs = data.songs.edges;
+  const createdSongSlugs = new Set<string>();
 
   songs.forEach(({ node }) => {
     const { slug, quote } = node.frontmatter;
 
-    if (!slug) {
+    if (!slug || createdSongSlugs.has(slug)) {
       return;
     }
+
+    createdSongSlugs.add(slug);
 
     createPage({
       path: slug,
